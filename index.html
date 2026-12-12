@@ -11,7 +11,8 @@ html{scroll-padding-top:env(safe-area-inset-top,0px)}
 .w{max-width:1180px;margin:0 auto;padding:34px 22px 52px}.w>h1{font-size:clamp(28px,4vw,42px);letter-spacing:-.045em;margin:0 0 8px;line-height:1.05}.w>h1 b{color:var(--gr-2);font-weight:800}.w>h1:first-letter{filter:drop-shadow(0 4px 10px rgba(129,182,76,.25))}.w>h1:after{content:"BROWSER-BASED CHESS ANALYSIS";display:block;margin-top:12px;color:var(--mu);font-size:11px;font-weight:800;letter-spacing:.16em}
 .card{background:linear-gradient(145deg,rgba(255,255,255,.045),transparent 60%),var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;margin-bottom:16px;box-shadow:var(--shadow)}
 #inp{max-width:860px;margin-top:26px;padding:24px}.sub{max-width:720px;color:var(--mu);font-size:16px;margin:0 0 22px}.eyebrow{display:inline-flex;align-items:center;gap:7px;margin-bottom:12px;color:var(--gr-2);font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase}.eyebrow:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--gr-2);box-shadow:0 0 0 5px rgba(155,211,90,.12)}
- .lookup{background:linear-gradient(135deg,rgba(129,182,76,.11),rgba(255,255,255,.025));border:1px solid rgba(155,211,90,.22);border-radius:14px;padding:15px;margin:0 0 17px}.lookup-title{font-size:13px;font-weight:800;margin-bottom:9px}.lookup-title span{color:var(--mu);font-weight:500}.lookup-row{display:flex;gap:9px;flex-wrap:wrap}.lookup-row input,.lookup-row select{min-height:42px;background:var(--bg-soft);color:var(--tx);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font:14px inherit;outline:0}.lookup-row input{flex:1;min-width:190px}.lookup-row select{flex:2;min-width:250px}.lookup-row input:focus,.lookup-row select:focus{border-color:var(--gr);box-shadow:0 0 0 4px rgba(129,182,76,.15)}#gamesMsg{display:block;color:var(--mu);font-size:12px;margin-top:9px;min-height:17px}textarea{width:100%;height:144px;background:var(--bg-soft);color:var(--tx);border:1px solid var(--line);border-radius:13px;padding:14px 15px;font:13px/1.55 ui-monospace,SFMono-Regular,Menlo,monospace;resize:vertical;outline:0;transition:border .2s,box-shadow .2s}textarea::placeholder{color:var(--mu)}textarea:focus{border-color:var(--gr);box-shadow:0 0 0 4px rgba(129,182,76,.15)}
+.lookup{background:linear-gradient(135deg,rgba(129,182,76,.11),rgba(255,255,255,.025));border:1px solid rgba(155,211,90,.22);border-radius:14px;padding:15px;margin:0 0 17px}.lookup-title{font-size:13px;font-weight:800;margin-bottom:9px}.lookup-title span{color:var(--mu);font-weight:500}.lookup-row{display:flex;gap:9px;flex-wrap:wrap}.lookup-row input,.lookup-row select{min-height:42px;background:var(--bg-soft);color:var(--tx);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font:14px inherit;outline:0}.lookup-row input{flex:1;min-width:190px}.lookup-row select{flex:2;min-width:250px}.lookup-row input:focus,.lookup-row select:focus{border-color:var(--gr);box-shadow:0 0 0 4px rgba(129,182,76,.15)}#gamesMsg{display:block;color:var(--mu);font-size:12px;margin-top:9px;min-height:17px}
+textarea{width:100%;height:144px;background:var(--bg-soft);color:var(--tx);border:1px solid var(--line);border-radius:13px;padding:14px 15px;font:13px/1.55 ui-monospace,SFMono-Regular,Menlo,monospace;resize:vertical;outline:0;transition:border .2s,box-shadow .2s}textarea::placeholder{color:var(--mu)}textarea:focus{border-color:var(--gr);box-shadow:0 0 0 4px rgba(129,182,76,.15)}
 button{background:linear-gradient(135deg,var(--gr-2),var(--gr));color:#11200b;border:0;border-radius:10px;padding:11px 17px;font-weight:800;font-size:14px;cursor:pointer;transition:transform .18s,box-shadow .18s,filter .18s}button:hover{transform:translateY(-1px);box-shadow:0 8px 20px rgba(129,182,76,.22);filter:saturate(1.08)}button:active{transform:translateY(0)}button:disabled{opacity:.55;cursor:wait;transform:none;box-shadow:none}button.s{background:var(--card-2);color:var(--tx);border:1px solid var(--line);font-weight:700}button.s:hover{border-color:rgba(155,211,90,.55);box-shadow:none}
 .row{display:flex;gap:9px;flex-wrap:wrap;margin-top:12px;align-items:center}#msg{color:var(--mu);font-size:13px}.hint{color:var(--mu);font-size:12px;margin-top:11px}#prog{height:7px;background:var(--ln);border-radius:99px;overflow:hidden;margin-top:14px;display:none}#prog i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--gr),var(--gr-2));border-radius:99px;transition:width .2s}
 #rev{display:none;margin-top:24px}.g{display:grid;grid-template-columns:minmax(0,1fr);gap:16px}@media(min-width:860px){.g{grid-template-columns:minmax(0,620px) minmax(330px,1fr);align-items:start}}
@@ -40,7 +41,6 @@ table{width:100%;border-collapse:collapse;font-size:13px}td{padding:7px 5px;bord
 <div class="card"><div class="acc"><div class="a1"><b id="aw"></b><span>White accuracy</span></div><div class="a2"><b id="ab"></b><span>Black accuracy</span></div></div></div>
 <div class="card"><svg id="gr" viewBox="0 0 300 60" preserveAspectRatio="none"></svg></div>
 <div class="card ov"><table id="tb"></table></div><div class="card" id="km"></div>
-
 
 </div></div>
 <div class="row"><button class="s" id="nw">New game</button></div></div>
@@ -73,11 +73,26 @@ async function jsEval(fen){await new Promise(r=>setTimeout(r));const g=new Chess
  return{cp:bv,best}}
 // ---------- analysis ----------
 function setMsg(t){$('#msg').textContent=t}
-function tag(p,k){const m=p.match(new RegExp("^\\["+k+" \"([^\\"]*)\\"]","m"));return m?m[1]:""}
+function tag(pgn,key){const m=pgn.match(new RegExp('^\\['+key+' \"([^\\"]*)\\"]','m'));return m?m[1]:''}
+function splitGames(pgn){return pgn.split(/(?=^\[Event\s)/m).map(x=>x.trim()).filter(x=>/^\[Event\s/m.test(x))}
 let playerGames=[];
-function label(p,i){return (i+1)+". "+(tag(p,"White")||"White")+" vs "+(tag(p,"Black")||"Black")+(tag(p,"Date")?" · "+tag(p,"Date"):"")}
-function chooseGame(){const i=+$("#gameSelect").value;if(!playerGames[i])return;$("#pgn").value=playerGames[i];setMsg("Game loaded. Click Review game to analyze it.")}
-async function findGames(){const u=$("#username").value.trim();if(!u){$("#gamesMsg").textContent="Enter a Chess.com username first.";return}const b=$("#findGames");b.disabled=true;$("#gamesMsg").textContent="Finding recent public games…";try{const p=await fetch("https://api.chess.com/pub/player/"+encodeURIComponent(u));if(!p.ok)throw Error(p.status===404?"Player not found.":"Could not load that player.");const d=await p.json(),a=(await (await fetch(d["@id"]+"/games/archives")).json()).archives||[],r=a.slice(-3).reverse(),q=await Promise.all(r.map(x=>fetch(x).then(z=>z.ok?z.json():{games:[]})));playerGames=q.flatMap(x=>x.games||[]).map(x=>x.pgn).filter(Boolean).reverse().slice(0,30);if(!playerGames.length)throw Error("No recent public games found.");const sel=$("#gameSelect");sel.innerHTML=playerGames.map((g,i)=>"<option value=""+i+"">"+label(g,i)+"</option>").join("");sel.disabled=false;chooseGame();$("#gamesMsg").textContent="Found "+playerGames.length+" recent games for "+(d.username||u)+"."}catch(e){$("#gamesMsg").textContent=e.message||"Could not load games. Try again."}finally{b.disabled=false}}
+function gameLabel(pgn,i){const w=tag(pgn,'White')||'White',b=tag(pgn,'Black')||'Black',d=tag(pgn,'Date')||'';return `${i+1}. ${w} vs ${b}${d?' · '+d:''}`}
+function chooseGame(){const i=+$('#gameSelect').value;if(!Number.isInteger(i)||!playerGames[i])return;$('#pgn').value=playerGames[i];setMsg('Game loaded. Click Review game to analyze it.');$('#gamesMsg').textContent=`Loaded ${gameLabel(playerGames[i],i).replace(/^\d+\. /,'')}`}
+async function findGames(){
+ const username=$('#username').value.trim();if(!username){$('#gamesMsg').textContent='Enter a Chess.com username first.';return}
+ const btn=$('#findGames');btn.disabled=true;$('#gameSelect').disabled=true;$('#gamesMsg').textContent='Finding recent public games…';
+ try{
+  const profile=await fetch('https://api.chess.com/pub/player/'+encodeURIComponent(username));
+  if(!profile.ok)throw new Error(profile.status===404?'Player not found.':'Could not load that player.');
+  const data=await profile.json(),archives=(await (await fetch(data['@id']+'/games/archives')).json()).archives||[];
+  const recent=archives.slice(-3).reverse();
+  const responses=await Promise.all(recent.map(u=>fetch(u).then(r=>r.ok?r.json():{games:[]})));
+  playerGames=responses.flatMap(x=>x.games||[]).map(x=>x.pgn).filter(Boolean).reverse().slice(0,30);
+  if(!playerGames.length)throw new Error('No recent public games found.');
+  const select=$('#gameSelect');select.innerHTML=playerGames.map((g,i)=>`<option value="${i}">${gameLabel(g,i)}</option>`).join('');select.disabled=false;chooseGame();$('#gamesMsg').textContent=`Found ${playerGames.length} recent games for ${data.username||username}.`;
+ }catch(e){playerGames=[];$('#gameSelect').innerHTML='<option>Select a game after searching</option>';$('#gamesMsg').textContent=e.message||'Could not load games. Try again.'}
+ finally{btn.disabled=false}
+}
 async function review(){
  const txt=$('#pgn').value.trim();if(!txt)return setMsg('Paste a PGN first.');
  if(/^https?:\/\//i.test(txt))return setMsg('Links can’t be loaded from this page. On chess.com open the game → Share → PGN, copy it and paste it here.');
@@ -98,3 +113,73 @@ async function review(){
 function classify(G){const n=G.moves.length;G.cls=[];G.loss=[];
  for(let i=0;i<n;i++){const m=G.moves[i],s=m.color==='w'?1:-1,wb=wp(s*G.E[i]),wa=wp(s*G.E[i+1]),loss=Math.max(0,wb-wa);
   G.loss.push(loss);const uci=m.from+m.to+(m.promotion||''),isB=uci===G.B[i];let c;
+  if(isB||loss<0.5)c='best';else if(loss<2)c='excellent';else if(loss<5)c='good';else if(loss<10)c='inaccuracy';else if(loss<20)c='mistake';else c='blunder';
+  const pv=i>0?G.cls[i-1]:'';
+  if(i<8&&loss<3&&c!=='best')c='book';
+  else if(loss>=5&&(pv==='mistake'||pv==='blunder')&&G.loss[i-1]>=15)c='miss';
+  else if(c==='best'&&wb<35&&wa>=wb-1&&m.piece!=='p')c='great';
+  if((c==='best'||c==='excellent'||c==='great')&&['n','b','r','q'].includes(m.piece)&&wb<92&&wa>=45){
+   const g=new Chess(G.fens[i+1]);const at=g.moves({verbose:true}).filter(x=>x.to===m.to&&PV[x.piece]<PV[m.piece]);
+   const val=m.captured?PV[m.captured]:0;if(at.length&&PV[m.piece]-val>=2&&!m.captured)c='brilliant'}
+  G.cls.push(c)}
+ G.acc={w:[],b:[]};G.moves.forEach((m,i)=>G.acc[m.color].push(Math.max(0,Math.min(100,103.1668*Math.exp(-0.04354*G.loss[i])-3.1669))));
+ return G}
+// ---------- render ----------
+function bdg(c,x){return `<div class="bg" style="background:${CL[c][2]}${x||''}">${CL[c][1]}</div>`}
+function pos(sq){const f=sq.charCodeAt(0)-97,r=+sq[1]-1;return{x:flip?7-f:f,y:flip?r:7-r}}
+function draw(){const fen=G.fens[idx],rows=fen.split(' ')[0].split('/'),lm=idx?G.moves[idx-1]:null;let h='';
+ for(let y=0;y<8;y++){let x=0;for(const ch of rows[y]){if(/\d/.test(ch)){x+=+ch;continue}
+  const f=x,r=7-y;x++;const p=pos(String.fromCharCode(97+f)+(r+1));
+  h+=`<div class="sq" style="left:${p.x*12.5}%;top:${p.y*12.5}%;background:transparent;z-index:2"><span class="pc ${ch===ch.toUpperCase()?'pw':'pb'}">${GL[ch.toLowerCase()]}\uFE0E</span></div>`}}
+ let sqs='';for(let y=0;y<8;y++)for(let x=0;x<8;x++){const f=flip?7-x:x,r=flip?y:7-y,sq=String.fromCharCode(97+f)+(r+1),hl=lm&&(lm.from===sq||lm.to===sq);
+  sqs+=`<div class="sq ${(f+r)%2?'l':'d'} ${hl?'hl':''}" style="left:${x*12.5}%;top:${y*12.5}%">${x===0?`<span class="co" style="left:2px;top:1px;color:${(f+r)%2?'#739552':'#ebecd0'}">${r+1}</span>`:''}${y===7?`<span class="co" style="right:2px;bottom:0;color:${(f+r)%2?'#739552':'#ebecd0'}">${String.fromCharCode(97+f)}</span>`:''}</div>`}
+ let badge='',arrow='';
+ if(lm){const c=G.cls[idx-1],p=pos(lm.to);badge=`<div style="position:absolute;left:${p.x*12.5}%;top:${p.y*12.5}%;width:12.5%;height:12.5%;z-index:6"><div style="position:relative;width:100%;height:100%">${bdg(c)}</div></div>`;
+  const bu=G.B[idx-1];if(bu&&['inaccuracy','mistake','miss','blunder'].includes(c)){const a=pos(bu.slice(0,2)),b=pos(bu.slice(2,4));
+   arrow=`<line x1="${a.x*12.5+6.25}" y1="${a.y*12.5+6.25}" x2="${b.x*12.5+6.25}" y2="${b.y*12.5+6.25}" stroke="#81b64c" stroke-width="2.2" stroke-linecap="round" opacity=".85" marker-end="url(#ah)"/>`}}
+ $('#bd').innerHTML=sqs+h+badge+`<svg id="ar" viewBox="0 0 100 100"><defs><marker id="ah" markerWidth="3" markerHeight="3" refX="1.5" refY="1.5" orient="auto"><path d="M0,0 L3,1.5 L0,3z" fill="#81b64c"/></marker></defs>${arrow}</svg>`;
+ const e=G.E[idx],w=wp(e);$('#ebw').style.height=(flip?100-w:w)+'%';$('#eb').style.background=flip?'#fff':'#403d39';$('#ebw').style.background=flip?'#403d39':'#fff';
+ const mt=Math.abs(e)>9000,lab=mt?'M'+Math.round((10000-Math.abs(e))/10):(e/100>=0?'+':'')+(e/100).toFixed(1);
+ const el=$('#ebl');el.textContent=lab;el.style.top=(e>=0)!==flip?'auto':'2px';el.style.bottom=(e>=0)!==flip?'2px':'auto';
+ el.style.color=(e>=0)!==flip?'#666':'#ddd';
+ const H=G.hdr,wn=H.White||'White',bn=H.Black||'Black';
+ $('#pt').textContent=flip?wn:bn;$('#pb').textContent=flip?bn:wn;$('#ptr').textContent=flip?(H.WhiteElo||''):(H.BlackElo||'');$('#pbr').textContent=flip?(H.BlackElo||''):(H.WhiteElo||'');
+ coach();document.querySelectorAll('#ml .on').forEach(x=>x.classList.remove('on'));const a=document.getElementById('m'+idx);if(a){a.classList.add('on');{const L=$('#ml');L.scrollTop=a.offsetTop-L.clientHeight/2+a.offsetHeight/2}}
+ gr()}
+function coach(){const c=$('#coach');if(!idx){c.innerHTML=`<div><b>${G.hdr.White||'White'}</b> vs <b>${G.hdr.Black||'Black'}</b><small>${G.hdr.Result||''} · ${G.moves.length} moves · use ◀ ▶ to step through</small></div>`;return}
+ const m=G.moves[idx-1],k=G.cls[idx-1];let s=`<b>${m.san}</b> is ${k==='book'?'a Book move':(/^(an?)/.test(CL[k][0])?CL[k][0]:CL[k][0]+' move')}`;let sub='';
+ if(['inaccuracy','mistake','miss','blunder'].includes(k)&&G.B[idx-1]){const t=new Chess(G.fens[idx-1]),b=G.B[idx-1],mv=t.move({from:b.slice(0,2),to:b.slice(2,4),promotion:b[4]});if(mv)sub=`Best was ${mv.san}`}
+ else if(k==='brilliant')sub='A strong sacrifice the engine loves';
+ c.innerHTML=bdg(k)+`<div>${s}<small>${sub}</small></div>`}
+function gr(){const n=G.E.length,pts=G.E.map((e,i)=>[(i/(n-1||1))*300,60-wp(e)*.6]);
+ const l=pts.map(p=>p.join(',')).join(' ');$('#gr').innerHTML=`<rect width="300" height="60" fill="#403d39"/><polygon points="0,60 ${l} 300,60" fill="#fff"/><line x1="0" x2="300" y1="30" y2="30" stroke="#888" stroke-width=".4"/><line x1="${pts[idx][0]}" x2="${pts[idx][0]}" y1="0" y2="60" stroke="#81b64c" stroke-width="1.5"/>`}
+function buildStatic(){$('#aw').textContent=avg(G.acc.w);$('#ab').textContent=avg(G.acc.b);
+ let t='',ml='';for(const k of Object.keys(CL)){const w=G.moves.filter((m,i)=>m.color==='w'&&G.cls[i]===k).length,b=G.moves.filter((m,i)=>m.color==='b'&&G.cls[i]===k).length;
+  t+=`<tr><td><span class="dot" style="background:${CL[k][2]}">${CL[k][1]}</span>${NAMES[k]}</td><td style="color:${CL[k][2]}"><b>${w}</b></td><td style="color:${CL[k][2]}"><b>${b}</b></td></tr>`}
+ $('#tb').innerHTML=t;
+ G.moves.forEach((m,i)=>{if(i%2===0)ml+=`<div class="n">${i/2+1}.</div>`;ml+=`<div id="m${i+1}" data-i="${i+1}"><span class="dot" style="background:${CL[G.cls[i]][2]}">${CL[G.cls[i]][1]}</span>${m.san}</div>`});
+ $('#ml').innerHTML=ml;stats()}
+const avg=a=>a.length?(a.reduce((x,y)=>x+y,0)/a.length).toFixed(1):'–';
+let V='both';
+function stats(){const H=G.hdr,nm={w:H.White||'White',b:H.Black||'Black'},ps=V==='both'?['w','b']:[V];
+ let t=`<tr><td></td>${ps.map(p=>`<td><b>${p==='w'?'White':'Black'}</b><br><small>${nm[p]}</small></td>`).join('')}</tr>`;
+ for(const k of Object.keys(CL))t+=`<tr><td><span class="dot" style="background:${CL[k][2]}">${CL[k][1]}</span>${NAMES[k]}</td>${ps.map(p=>`<td style="color:${CL[k][2]}"><b>${G.moves.filter((m,i)=>m.color===p&&G.cls[i]===k).length}</b></td>`).join('')}</tr>`;
+ t+=`<tr><td><b>Accuracy</b></td>${ps.map(p=>`<td><b>${avg(G.acc[p])}</b></td>`).join('')}</tr>`;
+ $('#tb').innerHTML=t;
+ const key=['brilliant','great','miss','mistake','blunder','inaccuracy'];let h='';
+ G.moves.forEach((m,i)=>{if(ps.includes(m.color)&&key.includes(G.cls[i]))h+=`<div data-i="${i+1}" style="padding:5px 4px;cursor:pointer;border-top:1px solid var(--ln)"><span class="dot" style="background:${CL[G.cls[i]][2]}">${CL[G.cls[i]][1]}</span>${Math.floor(i/2)+1}${m.color==='w'?'.':'...'} <b>${m.san}</b> <span style="color:${CL[G.cls[i]][2]}">${NAMES[G.cls[i]]}</span>${V==='both'?` <small>· ${nm[m.color]}</small>`:''}</div>`});
+ $('#km').innerHTML='<b>Key moments</b>'+(h||'<div style="color:var(--mu);padding:6px 0">None — a clean game!</div>');
+ $('#km').onclick=e=>{const d=e.target.closest('[data-i]');if(d)go(+d.dataset.i)};
+ document.querySelectorAll('#vw button').forEach(b=>b.classList.toggle('on',b.dataset.v===V));
+ document.querySelectorAll('#ml [data-i]').forEach(d=>{d.style.opacity=V==='both'||G.moves[+d.dataset.i-1].color===V?1:.35});
+ $('.a1').style.opacity=V==='b'?.4:1;$('.a2').style.opacity=V==='w'?.4:1}
+function setView(v){V=v;if(v!=='both')flip=v==='b';stats();draw()}
+document.querySelectorAll('#vw button').forEach(b=>b.onclick=()=>setView(b.dataset.v));
+function go(i){idx=Math.max(0,Math.min(G.moves.length,i));draw()}
+$('#ml').onclick=e=>{const d=e.target.closest('[data-i]');if(d)go(+d.dataset.i)};
+$('#gr').onclick=e=>{const r=e.currentTarget.getBoundingClientRect();go(Math.round((e.clientX-r.left)/r.width*G.moves.length))};
+document.querySelectorAll('.ctl button').forEach(b=>b.onclick=()=>{const a=b.dataset.a;if(a==='s')go(0);if(a==='p')go(idx-1);if(a==='n')go(idx+1);if(a==='e')go(G.moves.length);if(a==='f'){flip=!flip;draw()}});
+document.addEventListener('keydown',e=>{if(!G||$('#rev').style.display==='none')return;if(e.key==='ArrowLeft')go(idx-1);if(e.key==='ArrowRight')go(idx+1)});
+$('#go').onclick=review;$('#findGames').onclick=findGames;$('#gameSelect').onchange=chooseGame;$('#username').addEventListener('keydown',e=>{if(e.key==='Enter')findGames()});$('#nw').onclick=()=>{$('#rev').style.display='none';$('#inp').style.display='block'};
+$('#sm').onclick=()=>{$('#pgn').value='[White "Paul Morphy"]\n[Black "Duke of Brunswick & Count Isouard"]\n[Result "1-0"]\n\n1. e4 e5 2. Nf3 d6 3. d4 Bg4 4. dxe5 Bxf3 5. Qxf3 dxe5 6. Bc4 Nf6 7. Qb3 Qe7 8. Nc3 c6 9. Bg5 b5 10. Nxb5 cxb5 11. Bxb5+ Nbd7 12. O-O-O Rd8 13. Rxd7 Rxd7 14. Rd1 Qe6 15. Bxd7+ Nxd7 16. Qb8+ Nxb8 17. Rd8# 1-0'};
+</script></body></html>
